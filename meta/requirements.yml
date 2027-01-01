@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v1.2.3
 - name: andrewrothstein.epel
-  version: v1.1.13
+  src: https://github.com/andrewrothstein/ansible-epel.git
+  scm: git
+  version: 936af7bc9f2e9d775f6d257c7dce5c0a41b7a59d
